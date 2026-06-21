@@ -1,0 +1,6 @@
+{
+  "name": "Mphaya and Lesley's Tuckshop",
+  "description": "A website for a local restaurant featuring an online menu, table reservation system, and a location map.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

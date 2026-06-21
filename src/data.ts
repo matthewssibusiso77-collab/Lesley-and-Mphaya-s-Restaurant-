@@ -1,0 +1,87 @@
+import { MenuItem } from './types';
+
+export const MENU_ITEMS: MenuItem[] = [
+  {
+    id: 's1',
+    name: 'Crispy Calamari',
+    description: 'Lightly dusted calamari rings served with house-made tartare sauce and a lemon wedge.',
+    price: 8.50,
+    category: 'Starters',
+  },
+  {
+    id: 's2',
+    name: 'Spicy Buffalo Wings',
+    description: 'Crispy chicken wings tossed in our signature tuckshop hot sauce, served with blue cheese dip.',
+    price: 7.50,
+    category: 'Starters',
+    isSpicy: true,
+  },
+  {
+    id: 's3',
+    name: 'Garlic Butter Mushrooms',
+    description: 'Pan-fried button mushrooms in a rich garlic and herb butter, served with crusty sourdough.',
+    price: 6.50,
+    category: 'Starters',
+    isVegetarian: true,
+  },
+  {
+    id: 'm1',
+    name: "Lesley's Famous Burger",
+    description: 'Double smashed beef patty, melted cheddar, caramelized onions, crisp lettuce, and special sauce in a brioche bun. Served with fries.',
+    price: 14.50,
+    category: 'Mains',
+  },
+  {
+    id: 'm2',
+    name: 'Grilled Peri-Peri Chicken',
+    description: 'Half chicken marinated in spicy peri-peri sauce, flame-grilled and served with spicy rice and coleslaw.',
+    price: 16.00,
+    category: 'Mains',
+    isSpicy: true,
+  },
+  {
+    id: 'm3',
+    name: 'Tuckshop Fish & Chips',
+    description: 'Beer-battered cod fillet served with thick-cut chips, mushy peas, and homemade tartare sauce.',
+    price: 15.50,
+    category: 'Mains',
+  },
+  {
+    id: 'm4',
+    name: 'Roasted Vegetable Pasta',
+    description: 'Penne pasta tossed with roasted Mediterranean vegetables in a rich tomato and basil sauce.',
+    price: 12.50,
+    category: 'Mains',
+    isVegetarian: true,
+  },
+  {
+    id: 'd1',
+    name: 'Sticky Toffee Pudding',
+    description: 'Warm date pudding drizzled with rich butterscotch sauce, served with vanilla bean ice cream.',
+    price: 6.50,
+    category: 'Desserts',
+    isVegetarian: true,
+  },
+  {
+    id: 'd2',
+    name: 'Chocolate Fudge Brownie',
+    description: 'Decadent chocolate brownie served warm with chocolate sauce and fresh strawberries.',
+    price: 6.00,
+    category: 'Desserts',
+    isVegetarian: true,
+  },
+  {
+    id: 'dr1',
+    name: 'Craft Lemonade',
+    description: 'Freshly squeezed lemons, lightly sweetened and served over ice.',
+    price: 3.50,
+    category: 'Drinks',
+  },
+  {
+    id: 'dr2',
+    name: 'Local Pale Ale',
+    description: 'Refreshing pale ale from our local brewery. 330ml.',
+    price: 5.50,
+    category: 'Drinks',
+  }
+];
